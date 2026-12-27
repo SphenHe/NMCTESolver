@@ -1,0 +1,24 @@
+# Two-layer shield, base and thick cases. Boxes in cm: [xmin,xmax,ymin,ymax,zmin,zmax].
+title = 'q6'
+method = 'reference'  # reference / optimized
+target_rse = 0.05
+source = [2,5,-3,3,-3,3]
+strength = 1.0
+half_width = 15
+shield_start = 10
+interface = 25
+detector_half_width = 6
+# Rows: absorption fast, elastic fast, downscatter, absorption slow, elastic slow
+materials = [[0.005,0.060,0.040,0.010,0.150],[0.015,0.040,0.040,0.060,0.080]]
+[base]
+histories = 2000000
+seed = 127
+shield_end = 40
+detector = [45,50]
+right = 60
+[thick]
+histories = 10000000
+seed = 317
+shield_end = 55
+detector = [60,65]
+right = 75
