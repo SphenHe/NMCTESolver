@@ -14,3 +14,10 @@ __pycache__/
 *.nbc
 *.nbi
 .pytest_cache/
+
+# Part B: 本地构建与计算输出
+/cpp_cuda/build*/
+/cpp_cuda/*.o
+/cpp_cuda/q6
+/cpp_cuda/q6.exe
+/cpp_cuda/*.csv
